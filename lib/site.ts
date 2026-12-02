@@ -5,6 +5,10 @@ export const siteConfig = {
   // Change this when you deploy or buy a custom domain.
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://relic-ui.vercel.app",
   github: "https://github.com/relicui/relic-ui",
+  x: {
+    handle: "Shubham_Techi9",
+    url: "https://x.com/Shubham_Techi9",
+  },
   // Shown in the footer and on the legal pages.
   supportEmail: "tambeshubham2004@gmail.com" as string | undefined,
 

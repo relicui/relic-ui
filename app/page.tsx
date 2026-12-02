@@ -1,14 +1,5 @@
 import Link from "next/link"
-import {
-  Accessibility,
-  ArrowRight,
-  ArrowUpRight,
-  Code,
-  Keyboard,
-  Palette,
-  ShieldCheck,
-  SlidersHorizontal,
-} from "lucide-react"
+import { ArrowRight, ArrowUpRight } from "lucide-react"
 
 import { AutoDialNumberInput, AutoPerforatedCard } from "@/components/autoplay/auto-demos"
 import { AutoFoldTree, AutoVaultCode } from "@/components/autoplay/auto-demos-data"
@@ -16,12 +7,14 @@ import { AutoProfileDeck } from "@/components/autoplay/auto-demos-social"
 import { AutoplayFrame } from "@/components/autoplay/autoplay-frame"
 import { BrowseButton } from "@/components/browse-button"
 import { HeroAssembly } from "@/components/landing/hero-assembly"
+import { TestimonialWall, XLogo } from "@/components/landing/testimonial-wall"
 import { CodeBlock } from "@/components/docs/code-block"
 import { RelicMark } from "@/components/relic-logo"
 import { SiteFooter } from "@/components/site-footer"
 import { SiteHeader } from "@/components/site-header"
 import { docs } from "@/lib/docs"
 import { siteConfig } from "@/lib/site"
+import { testimonials } from "@/lib/testimonials"
 import { cn } from "@/lib/utils"
 import PerforationProgressDemo from "@/registry/relic/examples/perforation-progress-demo"
 import PromptDeckDemo from "@/registry/relic/examples/prompt-deck-demo"
@@ -96,44 +89,6 @@ function Tile({
     </div>
   )
 }
-
-/* -------------------------------------------------------------------------- */
-/*                                    Data                                    */
-/* -------------------------------------------------------------------------- */
-
-const details = [
-  {
-    icon: Keyboard,
-    title: "Keyboard first",
-    body: "Every interaction works without a mouse: hold Space to confirm, arrow through tabs, Enter to tear.",
-  },
-  {
-    icon: Accessibility,
-    title: "Respects reduced motion",
-    body: "If someone asks their device for less motion, every component calms down automatically.",
-  },
-  {
-    icon: Palette,
-    title: "Fits your theme",
-    body: "Built on shadcn/ui color tokens, so components follow your brand in light and dark mode.",
-  },
-  {
-    icon: SlidersHorizontal,
-    title: "Tuned by hand",
-    body: "Springs, timings and easing are tuned for how they feel, not just how they look in a GIF.",
-  },
-  {
-    icon: Code,
-    title: "Yours to own",
-    body: "Components install as source code in your project. Read it, change it, make it yours.",
-  },
-  {
-    icon: ShieldCheck,
-    title: "No tracking",
-    body: "No accounts, ads or cookies. Just anonymous visit counts that never follow you to other sites. The registry is static files.",
-  },
-]
-
 
 /* -------------------------------------------------------------------------- */
 /*                                    Page                                    */
@@ -331,29 +286,46 @@ export default function Page() {
 
         <SectionDivider />
 
-        {/* ------------------------------ Craft ----------------------------- */}
-        <section className="mx-auto max-w-6xl px-4 py-20">
-          <Eyebrow index="02">Craft</Eyebrow>
-          <h2 className="mt-3 max-w-xl text-3xl font-semibold tracking-tight md:text-4xl">
-            Crafted down to the last detail.
-          </h2>
-          <p className="mt-3 max-w-xl text-muted-foreground">
-            The animation is the part you see. The rest is what makes it safe
-            to ship.
-          </p>
-
-          <div className="mt-12 grid gap-px overflow-hidden rounded-2xl border bg-border sm:grid-cols-2 lg:grid-cols-3">
-            {details.map(({ icon: Icon, title, body }) => (
-              <div key={title} className="bg-background p-6">
-                <Icon className="size-5" aria-hidden />
-                <h3 className="mt-4 font-medium">{title}</h3>
-                <p className="mt-1.5 text-sm text-muted-foreground">{body}</p>
+        {/* --------------------------- Testimonials ------------------------- */}
+        {testimonials.length > 0 && (
+          <>
+            <section className="mx-auto max-w-6xl px-4 py-20">
+              <Eyebrow index="02">Community</Eyebrow>
+              <div className="mt-3 flex flex-wrap items-end justify-between gap-4">
+                <div>
+                  <h2 className="max-w-xl text-3xl font-semibold tracking-tight md:text-4xl">
+                    What people are saying.
+                  </h2>
+                  <p className="mt-3 max-w-xl text-muted-foreground">
+                    Unedited replies from developers on X.
+                  </p>
+                </div>
+                <a
+                  href={siteConfig.x.url}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="group flex flex-col gap-1 sm:items-end"
+                >
+                  <span className="inline-flex items-center gap-1.5 font-mono text-xs tracking-wide text-muted-foreground uppercase transition-colors group-hover:text-foreground">
+                    Follow on <XLogo className="size-3" />
+                  </span>
+                  <span className="relative inline-flex items-center gap-1 text-2xl font-semibold tracking-tight md:text-3xl">
+                    @{siteConfig.x.handle}
+                    <ArrowUpRight className="size-5 text-muted-foreground transition-[transform,color] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-brand md:size-6" />
+                    <span
+                      aria-hidden
+                      className="absolute right-0 -bottom-0.5 left-0 h-px animate-underline-sweep bg-brand group-hover:animate-none motion-reduce:animate-none"
+                    />
+                  </span>
+                </a>
               </div>
-            ))}
-          </div>
-        </section>
 
-        <SectionDivider />
+              <TestimonialWall testimonials={testimonials} />
+            </section>
+
+            <SectionDivider />
+          </>
+        )}
 
         {/* ----------------------------- Install ---------------------------- */}
         <section className="mx-auto max-w-6xl px-4 py-20">
