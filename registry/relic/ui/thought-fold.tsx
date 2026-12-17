@@ -2,10 +2,10 @@
 
 /**
  * Relic UI · Thought Fold
- * https://relic-ui.vercel.app/docs/thought-fold
+ * https://www.relicui.xyz/docs/thought-fold
  *
  * Copyright (c) 2026 Shubham Tambe
- * Open source under the MIT License: https://relic-ui.vercel.app/license
+ * Open source under the MIT License: https://www.relicui.xyz/license
  */
 
 import { useEffect, useId, useState } from "react"

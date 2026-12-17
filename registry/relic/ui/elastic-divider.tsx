@@ -2,10 +2,10 @@
 
 /**
  * Relic UI · Elastic Divider
- * https://relic-ui.vercel.app/docs/elastic-divider
+ * https://www.relicui.xyz/docs/elastic-divider
  *
  * Copyright (c) 2026 Shubham Tambe
- * Open source under the MIT License: https://relic-ui.vercel.app/license
+ * Open source under the MIT License: https://www.relicui.xyz/license
  */
 
 import { useRef } from "react"

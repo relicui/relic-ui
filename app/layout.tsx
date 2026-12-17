@@ -14,10 +14,55 @@ export const metadata: Metadata = {
   // Makes generated image URLs (link previews) absolute.
   metadataBase: new URL(siteConfig.url),
   title: {
-    default: siteConfig.name,
+    default: `${siteConfig.name} — Animated React Components for shadcn/ui`,
     template: `%s – ${siteConfig.name}`,
   },
   description: siteConfig.description,
+  applicationName: siteConfig.name,
+  keywords: [
+    "Relic UI",
+    "React components",
+    "animated React components",
+    "shadcn/ui",
+    "shadcn registry",
+    "Tailwind CSS components",
+    "Motion",
+    "Framer Motion",
+    "micro-interactions",
+    "React UI library",
+    "open source UI components",
+    "TypeScript UI components",
+  ],
+  authors: [{ name: siteConfig.operator, url: siteConfig.github }],
+  creator: siteConfig.operator,
+  publisher: siteConfig.name,
+  category: "technology",
+  openGraph: {
+    type: "website",
+    locale: "en_US",
+    url: siteConfig.url,
+    siteName: siteConfig.name,
+    title: `${siteConfig.name} — Animated React Components for shadcn/ui`,
+    description: siteConfig.description,
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: `${siteConfig.name} — Animated React Components for shadcn/ui`,
+    description: siteConfig.description,
+    creator: `@${siteConfig.x.handle}`,
+    site: `@${siteConfig.x.handle}`,
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-video-preview": -1,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    },
+  },
 }
 
 const geist = Geist({subsets:['latin'],variable:'--font-sans'})

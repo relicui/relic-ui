@@ -2,10 +2,10 @@
 
 /**
  * Relic UI · Geiger Counter
- * https://relic-ui.vercel.app/docs/geiger-counter
+ * https://www.relicui.xyz/docs/geiger-counter
  *
  * Copyright (c) 2026 Shubham Tambe
- * Open source under the MIT License: https://relic-ui.vercel.app/license
+ * Open source under the MIT License: https://www.relicui.xyz/license
  */
 
 import { useEffect, useState } from "react"

@@ -2,10 +2,10 @@
 
 /**
  * Relic UI · Console Fader
- * https://relic-ui.vercel.app/docs/console-fader
+ * https://www.relicui.xyz/docs/console-fader
  *
  * Copyright (c) 2026 Shubham Tambe
- * Open source under the MIT License: https://relic-ui.vercel.app/license
+ * Open source under the MIT License: https://www.relicui.xyz/license
  */
 
 import { useCallback, useLayoutEffect, useRef, useState } from "react"

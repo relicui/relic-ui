@@ -2,10 +2,10 @@
 
 /**
  * Relic UI · Scroll Unroll
- * https://relic-ui.vercel.app/docs/scroll-unroll
+ * https://www.relicui.xyz/docs/scroll-unroll
  *
  * Copyright (c) 2026 Shubham Tambe
- * Open source under the MIT License: https://relic-ui.vercel.app/license
+ * Open source under the MIT License: https://www.relicui.xyz/license
  */
 
 import { useId, useState } from "react"

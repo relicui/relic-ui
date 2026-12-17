@@ -2,10 +2,10 @@
 
 /**
  * Relic UI · Caret Field
- * https://relic-ui.vercel.app/docs/caret-field
+ * https://www.relicui.xyz/docs/caret-field
  *
  * Copyright (c) 2026 Shubham Tambe
- * Open source under the MIT License: https://relic-ui.vercel.app/license
+ * Open source under the MIT License: https://www.relicui.xyz/license
  */
 
 import { useEffect, useRef } from "react"

@@ -2,10 +2,10 @@
 
 /**
  * Relic UI · Caret Tag Input
- * https://relic-ui.vercel.app/docs/caret-tag-input
+ * https://www.relicui.xyz/docs/caret-tag-input
  *
  * Copyright (c) 2026 Shubham Tambe
- * Open source under the MIT License: https://relic-ui.vercel.app/license
+ * Open source under the MIT License: https://www.relicui.xyz/license
  */
 
 import { useLayoutEffect, useRef, useState } from "react"

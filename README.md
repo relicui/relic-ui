@@ -9,7 +9,7 @@
 Original, animated React components with physics you can feel.
 Built on shadcn/ui, tuned by hand, installed with one command.
 
-[Website](https://relic-ui.vercel.app) · [Components](https://relic-ui.vercel.app/docs) · [License](./LICENSE)
+[Website](https://www.relicui.xyz) · [Components](https://www.relicui.xyz/docs) · [License](./LICENSE)
 
 </div>
 
@@ -19,13 +19,13 @@ Built on shadcn/ui, tuned by hand, installed with one command.
 
 | Component | What it does |
 | --- | --- |
-| [Smooth Caret Input](https://relic-ui.vercel.app/docs/smooth-caret-input) | A text input whose caret glides between characters as letters ease in and out |
-| [Hold to Confirm Button](https://relic-ui.vercel.app/docs/hold-to-confirm-button) | A button for risky actions that only confirms after it's held down |
-| [Perforated Card](https://relic-ui.vercel.app/docs/perforated-card) | A ticket-style card with a stub you tear off to reveal hidden content |
-| [Fold Accordion](https://relic-ui.vercel.app/docs/fold-accordion) | An accordion whose panels unfold like a sheet of paper |
-| [Stretch Tabs](https://relic-ui.vercel.app/docs/stretch-tabs) | Tabs whose indicator stretches in the direction it moves |
-| [Elastic Divider](https://relic-ui.vercel.app/docs/elastic-divider) | A divider that bends toward the cursor like a string and wobbles back |
-| [Shimmer Button](https://relic-ui.vercel.app/docs/shimmer-button) | A button with a quiet sweep of light |
+| [Smooth Caret Input](https://www.relicui.xyz/docs/smooth-caret-input) | A text input whose caret glides between characters as letters ease in and out |
+| [Hold to Confirm Button](https://www.relicui.xyz/docs/hold-to-confirm-button) | A button for risky actions that only confirms after it's held down |
+| [Perforated Card](https://www.relicui.xyz/docs/perforated-card) | A ticket-style card with a stub you tear off to reveal hidden content |
+| [Fold Accordion](https://www.relicui.xyz/docs/fold-accordion) | An accordion whose panels unfold like a sheet of paper |
+| [Stretch Tabs](https://www.relicui.xyz/docs/stretch-tabs) | Tabs whose indicator stretches in the direction it moves |
+| [Elastic Divider](https://www.relicui.xyz/docs/elastic-divider) | A divider that bends toward the cursor like a string and wobbles back |
+| [Shimmer Button](https://www.relicui.xyz/docs/shimmer-button) | A button with a quiet sweep of light |
 
 Every component:
 
@@ -45,7 +45,7 @@ npx shadcn@latest init
 Then add any component:
 
 ```bash
-npx shadcn@latest add https://relic-ui.vercel.app/r/hold-to-confirm-button.json
+npx shadcn@latest add https://www.relicui.xyz/r/hold-to-confirm-button.json
 ```
 
 The source code lands in `components/ui`, ready to use and change:
@@ -66,7 +66,7 @@ export function DeleteProject() {
 
 Relic UI is **open source** under the [MIT License](./LICENSE). Use it in any project, personal or commercial.
 
-A credit link to [relic-ui.vercel.app](https://relic-ui.vercel.app) is appreciated, but not required. The Relic UI name and logo are not covered by the license.
+A credit link to [www.relicui.xyz](https://www.relicui.xyz) is appreciated, but not required. The Relic UI name and logo are not covered by the license.
 
 ## Run the docs locally
 

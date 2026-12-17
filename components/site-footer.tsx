@@ -4,10 +4,13 @@ import Link from "next/link"
 import { RelicMark } from "@/components/relic-logo"
 import { siteConfig } from "@/lib/site"
 
-const links = [
+const pageLinks = [
   { href: "/license", label: "License" },
   { href: "/privacy", label: "Privacy Policy" },
   { href: "/terms", label: "Terms of Service" },
+]
+
+const metaLinks = [
   { href: "/sitemap.xml", label: "Sitemap" },
   { href: "/robots.txt", label: "robots.txt" },
 ]
@@ -57,12 +60,21 @@ export function SiteFooter() {
           aria-label="Footer"
           className="flex flex-wrap items-center gap-x-2 gap-y-1"
         >
-          {links.map((link, i) => (
+          {pageLinks.map((link, i) => (
             <span key={link.href} className="flex items-center gap-2">
               {i > 0 && <Dot />}
               <Link href={link.href} className="hover:text-foreground">
                 {link.label}
               </Link>
+            </span>
+          ))}
+          {/* Plain anchors prevent Next.js RSC prefetch 404s on XML/TXT routes. */}
+          {metaLinks.map((link) => (
+            <span key={link.href} className="flex items-center gap-2">
+              <Dot />
+              <a href={link.href} className="hover:text-foreground">
+                {link.label}
+              </a>
             </span>
           ))}
           <Dot />

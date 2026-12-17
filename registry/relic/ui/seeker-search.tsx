@@ -2,10 +2,10 @@
 
 /**
  * Relic UI · Seeker Search
- * https://relic-ui.vercel.app/docs/seeker-search
+ * https://www.relicui.xyz/docs/seeker-search
  *
  * Copyright (c) 2026 Shubham Tambe
- * Open source under the MIT License: https://relic-ui.vercel.app/license
+ * Open source under the MIT License: https://www.relicui.xyz/license
  */
 
 import { useEffect, useId, useMemo, useRef, useState } from "react"

@@ -2,10 +2,10 @@
 
 /**
  * Relic UI · Follower Ticker
- * https://relic-ui.vercel.app/docs/follower-ticker
+ * https://www.relicui.xyz/docs/follower-ticker
  *
  * Copyright (c) 2026 Shubham Tambe
- * Open source under the MIT License: https://relic-ui.vercel.app/license
+ * Open source under the MIT License: https://www.relicui.xyz/license
  */
 
 import { useState } from "react"

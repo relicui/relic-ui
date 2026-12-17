@@ -2,10 +2,10 @@
 
 /**
  * Relic UI · Hourglass Loader
- * https://relic-ui.vercel.app/docs/hourglass-loader
+ * https://www.relicui.xyz/docs/hourglass-loader
  *
  * Copyright (c) 2026 Shubham Tambe
- * Open source under the MIT License: https://relic-ui.vercel.app/license
+ * Open source under the MIT License: https://www.relicui.xyz/license
  */
 
 import { useId } from "react"

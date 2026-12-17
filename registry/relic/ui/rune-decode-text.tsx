@@ -2,10 +2,10 @@
 
 /**
  * Relic UI · Rune Decode Text
- * https://relic-ui.vercel.app/docs/rune-decode-text
+ * https://www.relicui.xyz/docs/rune-decode-text
  *
  * Copyright (c) 2026 Shubham Tambe
- * Open source under the MIT License: https://relic-ui.vercel.app/license
+ * Open source under the MIT License: https://www.relicui.xyz/license
  */
 
 import { useEffect, useMemo, useRef, useState } from "react"

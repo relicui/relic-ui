@@ -2,10 +2,10 @@
 
 /**
  * Relic UI · Reach Rings
- * https://relic-ui.vercel.app/docs/reach-rings
+ * https://www.relicui.xyz/docs/reach-rings
  *
  * Copyright (c) 2026 Shubham Tambe
- * Open source under the MIT License: https://relic-ui.vercel.app/license
+ * Open source under the MIT License: https://www.relicui.xyz/license
  */
 
 import { useMemo, useState } from "react"

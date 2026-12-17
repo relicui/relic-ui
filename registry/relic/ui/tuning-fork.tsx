@@ -2,10 +2,10 @@
 
 /**
  * Relic UI · Tuning Fork
- * https://relic-ui.vercel.app/docs/tuning-fork
+ * https://www.relicui.xyz/docs/tuning-fork
  *
  * Copyright (c) 2026 Shubham Tambe
- * Open source under the MIT License: https://relic-ui.vercel.app/license
+ * Open source under the MIT License: https://www.relicui.xyz/license
  */
 
 import { useCallback, useEffect, useRef, useState } from "react"

@@ -2,10 +2,10 @@
 
 /**
  * Relic UI · Shimmer Button
- * https://relic-ui.vercel.app/docs/shimmer-button
+ * https://www.relicui.xyz/docs/shimmer-button
  *
  * Copyright (c) 2026 Shubham Tambe
- * Open source under the MIT License: https://relic-ui.vercel.app/license
+ * Open source under the MIT License: https://www.relicui.xyz/license
  */
 
 import { cva, type VariantProps } from "class-variance-authority"

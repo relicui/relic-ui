@@ -7,6 +7,7 @@ import {
   ComponentGallery,
   type GalleryItem,
 } from "@/components/gallery/component-gallery"
+import { JsonLd } from "@/components/json-ld"
 import { SiteFooter } from "@/components/site-footer"
 import { SiteHeader } from "@/components/site-header"
 import { categoryLabel, docs, docsByCategory } from "@/lib/docs"
@@ -15,10 +16,50 @@ import { siteConfig } from "@/lib/site"
 
 export const metadata: Metadata = {
   title: "Components",
-  description: `Browse every ${siteConfig.name} component, live. Search, filter by category, and try each one right on the page.`,
+  description: `Browse all ${docs.length} animated ${siteConfig.name} React components live. Search, filter by category, and install via the shadcn CLI.`,
+  alternates: {
+    canonical: "/components",
+  },
+  openGraph: {
+    url: "/components",
+    title: `Components – ${siteConfig.name}`,
+    description: `Browse all ${docs.length} animated ${siteConfig.name} React components live. Search, filter by category, and install via the shadcn CLI.`,
+  },
+  twitter: {
+    title: `Components – ${siteConfig.name}`,
+    description: `Browse all ${docs.length} animated ${siteConfig.name} React components live.`,
+  },
 }
 
 export default function ComponentsPage() {
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "CollectionPage",
+        name: `Components – ${siteConfig.name}`,
+        description: `Browse all ${docs.length} animated ${siteConfig.name} React components live.`,
+        url: `${siteConfig.url}/components`,
+      },
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          {
+            "@type": "ListItem",
+            position: 1,
+            name: "Home",
+            item: siteConfig.url,
+          },
+          {
+            "@type": "ListItem",
+            position: 2,
+            name: "Components",
+            item: `${siteConfig.url}/components`,
+          },
+        ],
+      },
+    ],
+  }
   // The demos render here on the server and are handed to the gallery,
   // so the filtering code stays small.
   const byCategory: GalleryItem[] = docsByCategory.flatMap((group) =>
@@ -61,6 +102,7 @@ export default function ComponentsPage() {
 
   return (
     <>
+      <JsonLd data={jsonLd} />
       <SiteHeader />
       <main className="mx-auto max-w-6xl px-4 pb-24">
         <section className="pt-16 pb-10 md:pt-24">

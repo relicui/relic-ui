@@ -1,3 +1,4 @@
+import type { Metadata } from "next"
 import Link from "next/link"
 import { ArrowRight, ArrowUpRight } from "lucide-react"
 
@@ -9,6 +10,7 @@ import { BrowseButton } from "@/components/browse-button"
 import { HeroAssembly } from "@/components/landing/hero-assembly"
 import { TestimonialWall, XLogo } from "@/components/landing/testimonial-wall"
 import { CodeBlock } from "@/components/docs/code-block"
+import { JsonLd } from "@/components/json-ld"
 import { RelicMark } from "@/components/relic-logo"
 import { SiteFooter } from "@/components/site-footer"
 import { SiteHeader } from "@/components/site-header"
@@ -94,11 +96,71 @@ function Tile({
 /*                                    Page                                    */
 /* -------------------------------------------------------------------------- */
 
+export const metadata: Metadata = {
+  title: {
+    absolute: `${siteConfig.name} — Animated React Components for shadcn/ui`,
+  },
+  description: `Discover ${docs.length} tactile, physics-based animated React components built with Tailwind CSS and Motion for shadcn/ui. Accessible, themeable, and installed in one CLI command.`,
+  alternates: {
+    canonical: "/",
+  },
+  openGraph: {
+    url: "/",
+    title: `${siteConfig.name} — Animated React Components for shadcn/ui`,
+    description: `Discover ${docs.length} tactile, physics-based animated React components built with Tailwind CSS and Motion for shadcn/ui.`,
+  },
+  twitter: {
+    title: `${siteConfig.name} — Animated React Components for shadcn/ui`,
+    description: `Discover ${docs.length} tactile, physics-based animated React components built with Tailwind CSS and Motion for shadcn/ui.`,
+  },
+}
+
 export default function Page() {
   const installUrl = `${siteConfig.url}/r/hold-to-confirm-button.json`
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": `${siteConfig.url}/#website`,
+        url: siteConfig.url,
+        name: siteConfig.name,
+        description: siteConfig.description,
+        inLanguage: "en-US",
+      },
+      {
+        "@type": "Organization",
+        "@id": `${siteConfig.url}/#organization`,
+        name: siteConfig.name,
+        url: siteConfig.url,
+        logo: `${siteConfig.url}/brand/avatar.png`,
+        sameAs: [siteConfig.github, siteConfig.x.url],
+      },
+      {
+        "@type": "SoftwareApplication",
+        name: siteConfig.name,
+        url: siteConfig.url,
+        applicationCategory: "DeveloperApplication",
+        operatingSystem: "Any",
+        description: `Open-source library of ${docs.length} animated React components built with Tailwind CSS and Motion for shadcn/ui.`,
+        license: `${siteConfig.url}/license`,
+        author: {
+          "@type": "Person",
+          name: siteConfig.operator,
+          url: siteConfig.x.url,
+        },
+        offers: {
+          "@type": "Offer",
+          price: "0",
+          priceCurrency: "USD",
+        },
+      },
+    ],
+  }
 
   return (
     <>
+      <JsonLd data={jsonLd} />
       <SiteHeader />
 
       <main>

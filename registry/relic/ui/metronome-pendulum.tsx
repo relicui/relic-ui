@@ -2,10 +2,10 @@
 
 /**
  * Relic UI · Metronome Pendulum
- * https://relic-ui.vercel.app/docs/metronome-pendulum
+ * https://www.relicui.xyz/docs/metronome-pendulum
  *
  * Copyright (c) 2026 Shubham Tambe
- * Open source under the MIT License: https://relic-ui.vercel.app/license
+ * Open source under the MIT License: https://www.relicui.xyz/license
  */
 
 import { useEffect, useRef, useState } from "react"

@@ -2,10 +2,10 @@
 
 /**
  * Relic UI · Context Gauge
- * https://relic-ui.vercel.app/docs/context-gauge
+ * https://www.relicui.xyz/docs/context-gauge
  *
  * Copyright (c) 2026 Shubham Tambe
- * Open source under the MIT License: https://relic-ui.vercel.app/license
+ * Open source under the MIT License: https://www.relicui.xyz/license
  */
 
 import { MotionConfig, motion, type Variants } from "motion/react"

@@ -2,10 +2,10 @@
 
 /**
  * Relic UI · Fold Tree
- * https://relic-ui.vercel.app/docs/fold-tree
+ * https://www.relicui.xyz/docs/fold-tree
  *
  * Copyright (c) 2026 Shubham Tambe
- * Open source under the MIT License: https://relic-ui.vercel.app/license
+ * Open source under the MIT License: https://www.relicui.xyz/license
  */
 
 import { useMemo, useRef, useState } from "react"

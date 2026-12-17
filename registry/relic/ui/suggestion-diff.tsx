@@ -2,10 +2,10 @@
 
 /**
  * Relic UI · Suggestion Diff
- * https://relic-ui.vercel.app/docs/suggestion-diff
+ * https://www.relicui.xyz/docs/suggestion-diff
  *
  * Copyright (c) 2026 Shubham Tambe
- * Open source under the MIT License: https://relic-ui.vercel.app/license
+ * Open source under the MIT License: https://www.relicui.xyz/license
  */
 
 import { useMemo, useState } from "react"

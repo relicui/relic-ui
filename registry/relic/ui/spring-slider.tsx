@@ -2,10 +2,10 @@
 
 /**
  * Relic UI · Spring Slider
- * https://relic-ui.vercel.app/docs/spring-slider
+ * https://www.relicui.xyz/docs/spring-slider
  *
  * Copyright (c) 2026 Shubham Tambe
- * Open source under the MIT License: https://relic-ui.vercel.app/license
+ * Open source under the MIT License: https://www.relicui.xyz/license
  */
 
 import { useEffect, useLayoutEffect, useRef, useState } from "react"

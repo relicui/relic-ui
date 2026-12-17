@@ -9,6 +9,12 @@ const { name, operator, country, url } = siteConfig
 export const metadata: Metadata = {
   title: "Terms of Service",
   description: `The terms for using ${name}: the website, the component registry and the license the components ship under.`,
+  alternates: { canonical: "/terms" },
+  openGraph: {
+    url: "/terms",
+    title: `Terms of Service – ${name}`,
+    description: `The terms for using ${name}: the website, the component registry and the license the components ship under.`,
+  },
 }
 
 export default function TermsPage() {

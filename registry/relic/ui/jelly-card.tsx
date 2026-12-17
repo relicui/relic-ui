@@ -2,10 +2,10 @@
 
 /**
  * Relic UI · Jelly Card
- * https://relic-ui.vercel.app/docs/jelly-card
+ * https://www.relicui.xyz/docs/jelly-card
  *
  * Copyright (c) 2026 Shubham Tambe
- * Open source under the MIT License: https://relic-ui.vercel.app/license
+ * Open source under the MIT License: https://www.relicui.xyz/license
  */
 
 import { useRef, useState } from "react"

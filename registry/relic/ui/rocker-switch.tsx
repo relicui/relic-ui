@@ -2,10 +2,10 @@
 
 /**
  * Relic UI · Rocker Switch
- * https://relic-ui.vercel.app/docs/rocker-switch
+ * https://www.relicui.xyz/docs/rocker-switch
  *
  * Copyright (c) 2026 Shubham Tambe
- * Open source under the MIT License: https://relic-ui.vercel.app/license
+ * Open source under the MIT License: https://www.relicui.xyz/license
  */
 
 import { useState } from "react"

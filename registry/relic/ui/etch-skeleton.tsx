@@ -2,10 +2,10 @@
 
 /**
  * Relic UI · Etch Skeleton
- * https://relic-ui.vercel.app/docs/etch-skeleton
+ * https://www.relicui.xyz/docs/etch-skeleton
  *
  * Copyright (c) 2026 Shubham Tambe
- * Open source under the MIT License: https://relic-ui.vercel.app/license
+ * Open source under the MIT License: https://www.relicui.xyz/license
  */
 
 import { motion, useReducedMotion } from "motion/react"

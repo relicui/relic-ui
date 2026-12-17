@@ -2,10 +2,10 @@
 
 /**
  * Relic UI · Stretch Tabs
- * https://relic-ui.vercel.app/docs/stretch-tabs
+ * https://www.relicui.xyz/docs/stretch-tabs
  *
  * Copyright (c) 2026 Shubham Tambe
- * Open source under the MIT License: https://relic-ui.vercel.app/license
+ * Open source under the MIT License: https://www.relicui.xyz/license
  */
 
 import { useLayoutEffect, useRef, useState } from "react"

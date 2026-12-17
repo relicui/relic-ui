@@ -2,10 +2,10 @@
 
 /**
  * Relic UI · Confidence Text
- * https://relic-ui.vercel.app/docs/confidence-text
+ * https://www.relicui.xyz/docs/confidence-text
  *
  * Copyright (c) 2026 Shubham Tambe
- * Open source under the MIT License: https://relic-ui.vercel.app/license
+ * Open source under the MIT License: https://www.relicui.xyz/license
  */
 
 import { motion, useReducedMotion } from "motion/react"

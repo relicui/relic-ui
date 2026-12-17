@@ -2,10 +2,10 @@
 
 /**
  * Relic UI · Dial Number Input
- * https://relic-ui.vercel.app/docs/dial-number-input
+ * https://www.relicui.xyz/docs/dial-number-input
  *
  * Copyright (c) 2026 Shubham Tambe
- * Open source under the MIT License: https://relic-ui.vercel.app/license
+ * Open source under the MIT License: https://www.relicui.xyz/license
  */
 
 import { useEffect, useRef, useState } from "react"

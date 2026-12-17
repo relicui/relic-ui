@@ -2,10 +2,10 @@
 
 /**
  * Relic UI · Liquid Progress
- * https://relic-ui.vercel.app/docs/liquid-progress
+ * https://www.relicui.xyz/docs/liquid-progress
  *
  * Copyright (c) 2026 Shubham Tambe
- * Open source under the MIT License: https://relic-ui.vercel.app/license
+ * Open source under the MIT License: https://www.relicui.xyz/license
  */
 
 import { useEffect, useId, useRef } from "react"

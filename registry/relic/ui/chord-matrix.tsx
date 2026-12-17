@@ -2,10 +2,10 @@
 
 /**
  * Relic UI · Chord Matrix
- * https://relic-ui.vercel.app/docs/chord-matrix
+ * https://www.relicui.xyz/docs/chord-matrix
  *
  * Copyright (c) 2026 Shubham Tambe
- * Open source under the MIT License: https://relic-ui.vercel.app/license
+ * Open source under the MIT License: https://www.relicui.xyz/license
  */
 
 import { useCallback, useEffect, useState } from "react"

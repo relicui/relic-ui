@@ -2,10 +2,10 @@
 
 /**
  * Relic UI · Crumple Trash
- * https://relic-ui.vercel.app/docs/crumple-trash
+ * https://www.relicui.xyz/docs/crumple-trash
  *
  * Copyright (c) 2026 Shubham Tambe
- * Open source under the MIT License: https://relic-ui.vercel.app/license
+ * Open source under the MIT License: https://www.relicui.xyz/license
  */
 
 import { useEffect, useRef, useState } from "react"

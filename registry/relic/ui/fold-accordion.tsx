@@ -2,10 +2,10 @@
 
 /**
  * Relic UI · Fold Accordion
- * https://relic-ui.vercel.app/docs/fold-accordion
+ * https://www.relicui.xyz/docs/fold-accordion
  *
  * Copyright (c) 2026 Shubham Tambe
- * Open source under the MIT License: https://relic-ui.vercel.app/license
+ * Open source under the MIT License: https://www.relicui.xyz/license
  */
 
 import { useId, useRef, useState } from "react"

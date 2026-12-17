@@ -2,10 +2,10 @@
 
 /**
  * Relic UI · Response Versions
- * https://relic-ui.vercel.app/docs/response-versions
+ * https://www.relicui.xyz/docs/response-versions
  *
  * Copyright (c) 2026 Shubham Tambe
- * Open source under the MIT License: https://relic-ui.vercel.app/license
+ * Open source under the MIT License: https://www.relicui.xyz/license
  */
 
 import { useState } from "react"

@@ -2,10 +2,10 @@
 
 /**
  * Relic UI · Newton's Cradle Loader
- * https://relic-ui.vercel.app/docs/newtons-cradle-loader
+ * https://www.relicui.xyz/docs/newtons-cradle-loader
  *
  * Copyright (c) 2026 Shubham Tambe
- * Open source under the MIT License: https://relic-ui.vercel.app/license
+ * Open source under the MIT License: https://www.relicui.xyz/license
  */
 
 import { motion, useReducedMotion, type Easing } from "motion/react"

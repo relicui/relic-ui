@@ -2,10 +2,10 @@
 
 /**
  * Relic UI · Orbit Menu
- * https://relic-ui.vercel.app/docs/orbit-menu
+ * https://www.relicui.xyz/docs/orbit-menu
  *
  * Copyright (c) 2026 Shubham Tambe
- * Open source under the MIT License: https://relic-ui.vercel.app/license
+ * Open source under the MIT License: https://www.relicui.xyz/license
  */
 
 import { useEffect, useId, useState } from "react"

@@ -8,6 +8,7 @@ import { Suspense } from "react"
 import { CodeBlock } from "@/components/docs/code-block"
 import { ComponentPreview } from "@/components/docs/component-preview"
 import { PropsTable } from "@/components/docs/props-table"
+import { JsonLd } from "@/components/json-ld"
 import { categoryLabel, docs, getDoc } from "@/lib/docs"
 import { siteConfig } from "@/lib/site"
 
@@ -23,7 +24,39 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params
   const doc = getDoc(slug)
   if (!doc) return {}
-  return { title: doc.title, description: doc.description }
+  const category = categoryLabel(doc.category)
+  const description = `${doc.description} Built with React, Tailwind CSS, and Motion for shadcn/ui. Install via CLI.`
+  const url = `/docs/${doc.name}`
+
+  return {
+    title: doc.title,
+    description,
+    keywords: [
+      doc.title,
+      doc.name,
+      category,
+      "React component",
+      "animated React component",
+      "shadcn/ui",
+      "Tailwind CSS",
+      "Motion",
+      siteConfig.name,
+    ],
+    alternates: {
+      canonical: url,
+    },
+    openGraph: {
+      type: "article",
+      url,
+      title: `${doc.title} – ${siteConfig.name}`,
+      description,
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: `${doc.title} – ${siteConfig.name}`,
+      description,
+    },
+  }
 }
 
 // Paths in registry.json start with "registry/". Scoping the read to that
@@ -70,9 +103,53 @@ async function ComponentDoc({ params }: Props) {
   const usage = await readSource(doc.demoPath)
   const source = await readSource(doc.files[0].path)
   const deps = doc.dependencies ?? []
+  const docUrl = `${siteConfig.url}/docs/${doc.name}`
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          {
+            "@type": "ListItem",
+            position: 1,
+            name: "Home",
+            item: siteConfig.url,
+          },
+          {
+            "@type": "ListItem",
+            position: 2,
+            name: "Docs",
+            item: `${siteConfig.url}/docs`,
+          },
+          {
+            "@type": "ListItem",
+            position: 3,
+            name: doc.title,
+            item: docUrl,
+          },
+        ],
+      },
+      {
+        "@type": "SoftwareSourceCode",
+        name: `${doc.title} — ${siteConfig.name}`,
+        description: doc.description,
+        url: docUrl,
+        codeRepository: siteConfig.github,
+        programmingLanguage: ["TypeScript", "TSX"],
+        runtimePlatform: "React",
+        license: `${siteConfig.url}/license`,
+        author: {
+          "@type": "Person",
+          name: siteConfig.operator,
+        },
+      },
+    ],
+  }
 
   return (
     <article className="max-w-3xl">
+      <JsonLd data={jsonLd} />
       <p className="mb-2 font-mono text-xs tracking-wide text-muted-foreground uppercase">
         {categoryLabel(doc.category)}
       </p>

@@ -2,10 +2,10 @@
 
 /**
  * Relic UI · Visitor Count
- * https://relic-ui.vercel.app/docs/visitor-count
+ * https://www.relicui.xyz/docs/visitor-count
  *
  * Copyright (c) 2026 Shubham Tambe
- * Open source under the MIT License: https://relic-ui.vercel.app/license
+ * Open source under the MIT License: https://www.relicui.xyz/license
  */
 
 import { useId, useMemo, useState } from "react"

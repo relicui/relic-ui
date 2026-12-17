@@ -2,10 +2,10 @@
 
 /**
  * Relic UI · Vault Code
- * https://relic-ui.vercel.app/docs/vault-code
+ * https://www.relicui.xyz/docs/vault-code
  *
  * Copyright (c) 2026 Shubham Tambe
- * Open source under the MIT License: https://relic-ui.vercel.app/license
+ * Open source under the MIT License: https://www.relicui.xyz/license
  */
 
 import { useId, useRef, useState } from "react"

@@ -2,10 +2,10 @@
 
 /**
  * Relic UI · Visitor Map
- * https://relic-ui.vercel.app/docs/visitor-map
+ * https://www.relicui.xyz/docs/visitor-map
  *
  * Copyright (c) 2026 Shubham Tambe
- * Open source under the MIT License: https://relic-ui.vercel.app/license
+ * Open source under the MIT License: https://www.relicui.xyz/license
  *
  * Land shapes: Natural Earth (public domain), baked into a 2.5° dot grid.
  */

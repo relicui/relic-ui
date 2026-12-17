@@ -3,12 +3,25 @@ import Link from "next/link"
 import { Accessibility, ArrowRight, ArrowUpRight, Palette, SlidersHorizontal } from "lucide-react"
 
 import { CodeBlock } from "@/components/docs/code-block"
+import { JsonLd } from "@/components/json-ld"
 import { docs, docsByCategory } from "@/lib/docs"
 import { siteConfig } from "@/lib/site"
 
 export const metadata: Metadata = {
   title: "Getting started",
-  description: `Install ${siteConfig.name} components with the shadcn CLI in three steps.`,
+  description: `Install ${docs.length} animated ${siteConfig.name} React components with the shadcn CLI or MCP server in three steps.`,
+  alternates: {
+    canonical: "/docs",
+  },
+  openGraph: {
+    url: "/docs",
+    title: `Getting started – ${siteConfig.name}`,
+    description: `Install ${docs.length} animated ${siteConfig.name} React components with the shadcn CLI or MCP server in three steps.`,
+  },
+  twitter: {
+    title: `Getting started – ${siteConfig.name}`,
+    description: `Install ${docs.length} animated ${siteConfig.name} React components with the shadcn CLI in three steps.`,
+  },
 }
 
 const STEPS = [
@@ -42,8 +55,28 @@ const PROMISES = [
 ]
 
 export default function GettingStarted() {
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      {
+        "@type": "ListItem",
+        position: 1,
+        name: "Home",
+        item: siteConfig.url,
+      },
+      {
+        "@type": "ListItem",
+        position: 2,
+        name: "Docs",
+        item: `${siteConfig.url}/docs`,
+      },
+    ],
+  }
+
   return (
     <article className="max-w-3xl">
+      <JsonLd data={jsonLd} />
       {/* Header */}
       <p className="font-mono text-xs tracking-wide text-muted-foreground uppercase">Documentation</p>
       <h1 className="mt-3 text-4xl font-semibold tracking-tighter md:text-5xl">Getting started</h1>

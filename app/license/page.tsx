@@ -14,6 +14,12 @@ import { siteConfig } from "@/lib/site"
 export const metadata: Metadata = {
   title: "License",
   description: `${siteConfig.name} is open source under the ${siteConfig.license}.`,
+  alternates: { canonical: "/license" },
+  openGraph: {
+    url: "/license",
+    title: `License – ${siteConfig.name}`,
+    description: `${siteConfig.name} is open source under the ${siteConfig.license}.`,
+  },
 }
 
 const CAN = [

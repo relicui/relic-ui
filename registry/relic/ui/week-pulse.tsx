@@ -2,10 +2,10 @@
 
 /**
  * Relic UI · Week Pulse
- * https://relic-ui.vercel.app/docs/week-pulse
+ * https://www.relicui.xyz/docs/week-pulse
  *
  * Copyright (c) 2026 Shubham Tambe
- * Open source under the MIT License: https://relic-ui.vercel.app/license
+ * Open source under the MIT License: https://www.relicui.xyz/license
  */
 
 import { useMemo, useRef, useState } from "react"
