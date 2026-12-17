@@ -12,24 +12,14 @@ import { SiteFooter } from "@/components/site-footer"
 import { SiteHeader } from "@/components/site-header"
 import { categoryLabel, docs, docsByCategory } from "@/lib/docs"
 import { FEATURED_COMPONENTS, NEW_COMPONENTS, WIDE_COMPONENTS } from "@/lib/docs-shared"
+import { createPageMetadata } from "@/lib/seo"
 import { siteConfig } from "@/lib/site"
 
-export const metadata: Metadata = {
+export const metadata: Metadata = createPageMetadata({
   title: "Components",
   description: `Browse all ${docs.length} animated ${siteConfig.name} React components live. Search, filter by category, and install via the shadcn CLI.`,
-  alternates: {
-    canonical: "/components",
-  },
-  openGraph: {
-    url: "/components",
-    title: `Components – ${siteConfig.name}`,
-    description: `Browse all ${docs.length} animated ${siteConfig.name} React components live. Search, filter by category, and install via the shadcn CLI.`,
-  },
-  twitter: {
-    title: `Components – ${siteConfig.name}`,
-    description: `Browse all ${docs.length} animated ${siteConfig.name} React components live.`,
-  },
-}
+  path: "/components",
+})
 
 export default function ComponentsPage() {
   const jsonLd = {

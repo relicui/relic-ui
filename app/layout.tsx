@@ -7,6 +7,7 @@ import "./globals.css"
 import { CopyToast } from "@/components/copy-toast"
 import { SmoothScroll } from "@/components/smooth-scroll"
 import { ThemeProvider } from "@/components/theme-provider"
+import { defaultOgImage } from "@/lib/seo"
 import { siteConfig } from "@/lib/site"
 import { cn } from "@/lib/utils";
 
@@ -44,6 +45,7 @@ export const metadata: Metadata = {
     siteName: siteConfig.name,
     title: `${siteConfig.name} — Animated React Components for shadcn/ui`,
     description: siteConfig.description,
+    images: [defaultOgImage],
   },
   twitter: {
     card: "summary_large_image",
@@ -51,6 +53,7 @@ export const metadata: Metadata = {
     description: siteConfig.description,
     creator: `@${siteConfig.x.handle}`,
     site: `@${siteConfig.x.handle}`,
+    images: [defaultOgImage],
   },
   robots: {
     index: true,

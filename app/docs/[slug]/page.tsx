@@ -10,6 +10,7 @@ import { ComponentPreview } from "@/components/docs/component-preview"
 import { PropsTable } from "@/components/docs/props-table"
 import { JsonLd } from "@/components/json-ld"
 import { categoryLabel, docs, getDoc } from "@/lib/docs"
+import { createPageMetadata } from "@/lib/seo"
 import { siteConfig } from "@/lib/site"
 
 type Props = { params: Promise<{ slug: string }> }
@@ -25,12 +26,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const doc = getDoc(slug)
   if (!doc) return {}
   const category = categoryLabel(doc.category)
-  const description = `${doc.description} Built with React, Tailwind CSS, and Motion for shadcn/ui. Install via CLI.`
-  const url = `/docs/${doc.name}`
 
-  return {
+  return createPageMetadata({
     title: doc.title,
-    description,
+    description: `${doc.description} Built with React, Tailwind CSS, and Motion for shadcn/ui. Install via CLI.`,
+    path: `/docs/${doc.name}`,
+    ogType: "article",
     keywords: [
       doc.title,
       doc.name,
@@ -42,21 +43,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       "Motion",
       siteConfig.name,
     ],
-    alternates: {
-      canonical: url,
-    },
-    openGraph: {
-      type: "article",
-      url,
-      title: `${doc.title} – ${siteConfig.name}`,
-      description,
-    },
-    twitter: {
-      card: "summary_large_image",
-      title: `${doc.title} – ${siteConfig.name}`,
-      description,
-    },
-  }
+  })
 }
 
 // Paths in registry.json start with "registry/". Scoping the read to that

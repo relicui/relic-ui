@@ -5,24 +5,14 @@ import { Accessibility, ArrowRight, ArrowUpRight, Palette, SlidersHorizontal } f
 import { CodeBlock } from "@/components/docs/code-block"
 import { JsonLd } from "@/components/json-ld"
 import { docs, docsByCategory } from "@/lib/docs"
+import { createPageMetadata } from "@/lib/seo"
 import { siteConfig } from "@/lib/site"
 
-export const metadata: Metadata = {
+export const metadata: Metadata = createPageMetadata({
   title: "Getting started",
   description: `Install ${docs.length} animated ${siteConfig.name} React components with the shadcn CLI or MCP server in three steps.`,
-  alternates: {
-    canonical: "/docs",
-  },
-  openGraph: {
-    url: "/docs",
-    title: `Getting started – ${siteConfig.name}`,
-    description: `Install ${docs.length} animated ${siteConfig.name} React components with the shadcn CLI or MCP server in three steps.`,
-  },
-  twitter: {
-    title: `Getting started – ${siteConfig.name}`,
-    description: `Install ${docs.length} animated ${siteConfig.name} React components with the shadcn CLI in three steps.`,
-  },
-}
+  path: "/docs",
+})
 
 const STEPS = [
   {

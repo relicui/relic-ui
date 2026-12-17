@@ -9,18 +9,14 @@ import { LicenseScroll } from "@/components/license-scroll"
 import { RelicMark } from "@/components/relic-logo"
 import { SiteFooter } from "@/components/site-footer"
 import { SiteHeader } from "@/components/site-header"
+import { createPageMetadata } from "@/lib/seo"
 import { siteConfig } from "@/lib/site"
 
-export const metadata: Metadata = {
+export const metadata: Metadata = createPageMetadata({
   title: "License",
   description: `${siteConfig.name} is open source under the ${siteConfig.license}.`,
-  alternates: { canonical: "/license" },
-  openGraph: {
-    url: "/license",
-    title: `License – ${siteConfig.name}`,
-    description: `${siteConfig.name} is open source under the ${siteConfig.license}.`,
-  },
-}
+  path: "/license",
+})
 
 const CAN = [
   "Use the components in personal and commercial projects",

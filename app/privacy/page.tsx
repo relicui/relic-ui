@@ -1,20 +1,16 @@
 import type { Metadata } from "next"
 
 import { LegalContact, LegalPage } from "@/components/legal-page"
+import { createPageMetadata } from "@/lib/seo"
 import { siteConfig } from "@/lib/site"
 
 const { name, operator, country, url } = siteConfig
 
-export const metadata: Metadata = {
+export const metadata: Metadata = createPageMetadata({
   title: "Privacy Policy",
   description: `How ${name} handles your data: no accounts, no ads, no analytics and no tracking cookies.`,
-  alternates: { canonical: "/privacy" },
-  openGraph: {
-    url: "/privacy",
-    title: `Privacy Policy – ${name}`,
-    description: `How ${name} handles your data: no accounts, no ads, no analytics and no tracking cookies.`,
-  },
-}
+  path: "/privacy",
+})
 
 function Item({ title, children }: { title: string; children: React.ReactNode }) {
   return (

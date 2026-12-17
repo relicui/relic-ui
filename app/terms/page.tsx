@@ -2,20 +2,16 @@ import type { Metadata } from "next"
 import Link from "next/link"
 
 import { LegalContact, LegalPage } from "@/components/legal-page"
+import { createPageMetadata } from "@/lib/seo"
 import { siteConfig } from "@/lib/site"
 
 const { name, operator, country, url } = siteConfig
 
-export const metadata: Metadata = {
+export const metadata: Metadata = createPageMetadata({
   title: "Terms of Service",
   description: `The terms for using ${name}: the website, the component registry and the license the components ship under.`,
-  alternates: { canonical: "/terms" },
-  openGraph: {
-    url: "/terms",
-    title: `Terms of Service – ${name}`,
-    description: `The terms for using ${name}: the website, the component registry and the license the components ship under.`,
-  },
-}
+  path: "/terms",
+})
 
 export default function TermsPage() {
   return (

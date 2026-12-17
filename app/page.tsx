@@ -15,6 +15,7 @@ import { RelicMark } from "@/components/relic-logo"
 import { SiteFooter } from "@/components/site-footer"
 import { SiteHeader } from "@/components/site-header"
 import { docs } from "@/lib/docs"
+import { createPageMetadata } from "@/lib/seo"
 import { siteConfig } from "@/lib/site"
 import { testimonials } from "@/lib/testimonials"
 import { cn } from "@/lib/utils"
@@ -96,24 +97,13 @@ function Tile({
 /*                                    Page                                    */
 /* -------------------------------------------------------------------------- */
 
-export const metadata: Metadata = {
-  title: {
-    absolute: `${siteConfig.name} — Animated React Components for shadcn/ui`,
-  },
+export const metadata: Metadata = createPageMetadata({
+  title: `${siteConfig.name} — Animated React Components for shadcn/ui`,
+  absoluteTitle: true,
   description: `Discover ${docs.length} tactile, physics-based animated React components built with Tailwind CSS and Motion for shadcn/ui. Accessible, themeable, and installed in one CLI command.`,
-  alternates: {
-    canonical: "/",
-  },
-  openGraph: {
-    url: "/",
-    title: `${siteConfig.name} — Animated React Components for shadcn/ui`,
-    description: `Discover ${docs.length} tactile, physics-based animated React components built with Tailwind CSS and Motion for shadcn/ui.`,
-  },
-  twitter: {
-    title: `${siteConfig.name} — Animated React Components for shadcn/ui`,
-    description: `Discover ${docs.length} tactile, physics-based animated React components built with Tailwind CSS and Motion for shadcn/ui.`,
-  },
-}
+  path: "/",
+  includeDefaultImage: false,
+})
 
 export default function Page() {
   const installUrl = `${siteConfig.url}/r/hold-to-confirm-button.json`
